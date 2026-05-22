@@ -1,0 +1,25 @@
+@ChefRentalApi_HostAddress = http://localhost:5068
+
+GET {{ChefRentalApi_HostAddress}}/api/berlesek
+Accept: application/json
+
+###
+GET {{ChefRentalApi_HostAddress}}/api/berlesek/1
+Accept: application/json
+
+###
+POST {{ChefRentalApi_HostAddress}}/api/berlesek
+Content-Type: application/json
+
+{
+  "uid": 1,
+  "chefId": 1,
+  "startDate": "2026-05-23T00:00:00",
+  "endDate": "2026-05-26T00:00:00",
+  "dailyRate": 10,
+  "baseFee": 100
+}
+
+###
+DELETE {{ChefRentalApi_HostAddress}}/api/berlesek/1
+

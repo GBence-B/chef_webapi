@@ -1,0 +1,6 @@
+@ChefRentalApi_HostAddress = http://localhost:5068
+
+GET {{ChefRentalApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
